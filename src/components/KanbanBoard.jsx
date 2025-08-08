@@ -1,11 +1,8 @@
-// Asegúrate de que este código esté en el archivo: src/components/KanbanBoard.jsx
 import React, { useMemo } from 'react';
 import { DndContext } from '@dnd-kit/core';
 import Column from './Column';
 
 const KanbanBoard = ({ project, tasks, onTaskMove, onNewTaskClick, onTaskClick }) => {
-  // --- CORRECCIÓN ---
-  // Se añade esta "guarda" para evitar errores si el proyecto aún no se ha cargado.
   console.log(project)
   // Si no hay proyecto, el componente no renderiza nada.
   if (!project || !project.id || !project.columns) {
